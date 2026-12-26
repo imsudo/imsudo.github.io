@@ -1265,7 +1265,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #651bff;
+    background: #0d95ab;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -3167,7 +3167,6 @@ header.header {
 }
 .main-inner .post-block,
 .main-inner .sub-menu,
-.main-inner .pagination,
 .main-inner > .comments,
 .main-inner .comments {
   background: var(--content-bg-color);
@@ -3180,7 +3179,6 @@ header.header {
   border-radius: 16px;
   box-shadow: var(--imsudo-shadow);
 }
-.main-inner .pagination,
 .main-inner > .comments,
 .main-inner .comments {
   margin-top: 20px;
@@ -4010,32 +4008,76 @@ figure.highlight .copy-btn:hover {
   color: var(--imsudo-accent-strong);
 }
 .main-inner .pagination {
-  padding: 14px 20px;
+  display: flex;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  max-width: 100%;
+  margin: 24px auto 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
 }
 .pagination .prev,
 .pagination .next,
 .pagination .page-number {
-  min-width: 32px;
-  margin: 0 4px;
-  padding: 4px 12px;
-  background: transparent;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-width: 38px;
+  height: 38px;
+  margin: 0 0 0 -1px;
+  padding: 0 12px;
+  background: var(--content-bg-color);
   border: 1px solid var(--imsudo-border);
-  border-radius: 999px;
-  color: var(--text-color);
+  border-radius: 0;
+  color: var(--imsudo-accent);
+  font-size: 14px;
   line-height: 1.5;
-  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
-.pagination .prev:hover,
-.pagination .next:hover,
-.pagination .page-number:hover {
+.pagination .prev:first-child,
+.pagination .next:first-child,
+.pagination .page-number:first-child {
+  margin-left: 0;
+  border-top-left-radius: 6px;
+  border-bottom-left-radius: 6px;
+}
+.pagination .prev:last-child,
+.pagination .next:last-child,
+.pagination .page-number:last-child {
+  border-top-right-radius: 6px;
+  border-bottom-right-radius: 6px;
+}
+.pagination a.prev:hover,
+.pagination a.next:hover,
+.pagination a.page-number:hover {
+  z-index: 2;
+  background: var(--imsudo-accent-soft);
   border-color: var(--imsudo-accent-border);
   color: var(--imsudo-accent-strong);
-  background: var(--imsudo-accent-soft);
 }
 .pagination .page-number.current {
+  z-index: 1;
   background: var(--imsudo-accent);
   border-color: var(--imsudo-accent);
   color: var(--imsudo-on-accent);
+}
+.pagination .extend i {
+  display: none;
+}
+.pagination .extend.prev::before {
+  content: '上一页';
+}
+.pagination .extend.next::before {
+  content: '下一页';
 }
 .footer {
   width: 100%;
@@ -4366,10 +4408,12 @@ html[data-theme='light'] .hljs-meta .hljs-string {
     font-size: 25px;
   }
   .main-inner .post-block:not(:first-child):not(:first-child),
-  .main-inner .pagination,
   .main-inner > .comments,
   .main-inner .comments {
     margin-top: 14px;
+  }
+  .main-inner .pagination {
+    margin-top: 18px;
   }
   .main-inner.index > .post-block {
     padding: 22px 20px 20px;
@@ -4436,8 +4480,10 @@ html[data-theme='light'] .hljs-meta .hljs-string {
   .pagination .prev,
   .pagination .next,
   .pagination .page-number {
-    margin: 0 3px;
-    padding: 4px 10px;
+    min-width: 34px;
+    height: 34px;
+    padding: 0 10px;
+    font-size: 13px;
   }
   .footer {
     padding-bottom: 28px;
