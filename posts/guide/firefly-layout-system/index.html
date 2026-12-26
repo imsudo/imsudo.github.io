@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width">
-<meta name="theme-color" content="#c78b3c"><meta name="generator" content="Hexo 8.1.2">
-
+<meta name="theme-color" content="#1f6fd0"><meta name="generator" content="Hexo 8.1.2">
+  <link rel="preload" href="/css/main.css" as="style">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon.png">
-  <link rel="mask-icon" href="/img/favicon.png" color="#c78b3c">
+  <link rel="mask-icon" href="/img/favicon.png" color="#1f6fd0">
 
 <link rel="stylesheet" href="/css/main.css">
 
 
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha256-4Lad8m4ZWW1Lgb9+sMVLYEfnIh7BjV1NQMEe79Pviks=" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"www.imsudo.cn","root":"/","images":"/images","scheme":"Gemini","darkmode":false,"version":"8.29.1","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"always","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.json","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"www.imsudo.cn","root":"/","images":"/images","scheme":"Gemini","darkmode":false,"version":"8.29.1","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"always","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.json","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
     <meta name="description" content="深入了解 Firefly 的布局系统，包括侧边栏布局（左侧&#x2F;双侧）和文章列表布局（列表&#x2F;网格），以及自适应网格列数。">
 <meta property="og:type" content="article">
@@ -40,7 +40,7 @@
 <meta property="og:image" content="https://www.imsudo.cn/images/posts/left-grid3.avif">
 <meta property="og:image" content="https://www.imsudo.cn/images/posts/masonry.avif">
 <meta property="article:published_time" content="1970-01-02T16:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-20T11:59:19.792Z">
+<meta property="article:modified_time" content="2026-12-26T12:20:09.433Z">
 <meta property="article:author" content="imxishuo">
 <meta property="article:tag" content="Firefly">
 <meta property="article:tag" content="博客">
@@ -67,7 +67,7 @@
 
 
   
-<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
 <script src="/js/third-party/search/local-search.js" defer></script>
@@ -83,22 +83,9 @@
 
 
 
-  
-
-  <script class="next-config" data-name="enableMath" type="application/json">false</script><script class="next-config" data-name="mathjax" type="application/json">{"enable":true,"tags":"none","display_overflow":"scroll","js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mathjax/4.1.3/tex-mml-chtml.js","integrity":"sha256-ihPtDDm7pTmSF9ViEsItlvsrBTsNkz0MOXMchzOwCQw="}}</script>
-<script src="/js/third-party/math/mathjax.js" defer></script>
-
-
 <script>
 (function () {
-  try {
-    var mode = localStorage.getItem('imsudo-theme');
-    var hour = new Date().getHours();
-    var dark = mode === 'dark' || (mode !== 'light' && (hour >= 19 || hour < 7));
-    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
-  } catch (e) {
-    document.documentElement.setAttribute('data-theme', 'light');
-  }
+  document.documentElement.setAttribute('data-theme', 'light');
 })();
 </script>
 
@@ -107,7 +94,7 @@
   </noscript>
 </head>
 
-<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+<body itemscope itemtype="http://schema.org/WebPage">
   <div class="headband"></div>
 
   <main class="main">
@@ -193,8 +180,6 @@
 
         <div class="site-overview-wrap sidebar-panel">
           <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
-    <img class="site-author-image" itemprop="image" alt="imxishuo"
-      src="/img/avatar-dog.png">
   <p class="site-author-name" itemprop="name">imxishuo</p>
   <div class="site-description" itemprop="description">技术 · 设计 · 生活</div>
 </div>
@@ -248,7 +233,7 @@
     <link itemprop="mainEntityOfPage" href="https://www.imsudo.cn/posts/guide/firefly-layout-system/">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/img/avatar-dog.png">
+      <meta itemprop="image" content="/images/avatar.gif">
       <meta itemprop="name" content="imxishuo">
     </span>
 
@@ -299,11 +284,11 @@
     <div class="post-body" itemprop="articleBody"><h2 id="📖-概述"><a href="#📖-概述" class="headerlink" title="📖 概述"></a>📖 概述</h2><p>Firefly 提供了灵活的布局系统，允许您根据内容需求和个人喜好自定义博客的视觉呈现方式。布局系统主要包括<strong>侧边栏布局</strong>和<strong>文章列表布局</strong>两个维度，它们相互配合，共同决定了页面的整体结构。</p>
 <p>本文将详细介绍 Firefly 的各种布局模式、它们的特点、使用场景，以及不同布局组合的效果。</p>
 <hr>
-<p><img src="/images/posts/left-list.avif" alt="左侧边栏+列表布局"><br><img src="/images/posts/right-grid2.avif" alt="右侧边栏+网格布局"><br><img src="/images/posts/left-grid3.avif" alt="左侧边栏+三列网格布局"></p>
-<p><img src="/images/posts/both-list.avif" alt="双侧边栏+列表布局"><br><img src="/images/posts/both-grid.avif" alt="双侧边栏+网格布局"><br><img src="/images/posts/masonry.avif" alt="双侧边栏+网格瀑布流布局"></p>
+<p><img src="/images/posts/left-list.avif" alt="左侧边栏+列表布局" loading="lazy" decoding="async" width="2192" height="1233"><br><img src="/images/posts/right-grid2.avif" alt="右侧边栏+网格布局" loading="lazy" decoding="async" width="2192" height="1233"><br><img src="/images/posts/left-grid3.avif" alt="左侧边栏+三列网格布局" loading="lazy" decoding="async" width="2192" height="1233"></p>
+<p><img src="/images/posts/both-list.avif" alt="双侧边栏+列表布局" loading="lazy" decoding="async" width="2192" height="1233"><br><img src="/images/posts/both-grid.avif" alt="双侧边栏+网格布局" loading="lazy" decoding="async" width="2192" height="1233"><br><img src="/images/posts/masonry.avif" alt="双侧边栏+网格瀑布流布局" loading="lazy" decoding="async" width="2192" height="1233"></p>
 <h2 id="一、侧边栏布局系统"><a href="#一、侧边栏布局系统" class="headerlink" title="一、侧边栏布局系统"></a>一、侧边栏布局系统</h2><p>侧边栏是博客页面的重要组成部分，用于展示导航、分类、标签、统计信息等辅助内容。Firefly 支持两种侧边栏布局模式。</p>
-<h3 id="1-1-单侧边栏模式"><a href="#1-1-单侧边栏模式" class="headerlink" title="1.1 单侧边栏模式"></a>1.1 单侧边栏模式</h3><h4 id="左侧边栏-position-“left”"><a href="#左侧边栏-position-“left”" class="headerlink" title="左侧边栏 (position: “left”)"></a>左侧边栏 (position: “left”)</h4><p><img src="/images/posts/left-list.avif" alt="左侧边栏布局"></p>
-<h4 id="右侧边栏-position-“right”"><a href="#右侧边栏-position-“right”" class="headerlink" title="右侧边栏 (position: “right”)"></a>右侧边栏 (position: “right”)</h4><p><img src="/images/posts/right-grid2.avif" alt="右侧边栏布局"></p>
+<h3 id="1-1-单侧边栏模式"><a href="#1-1-单侧边栏模式" class="headerlink" title="1.1 单侧边栏模式"></a>1.1 单侧边栏模式</h3><h4 id="左侧边栏-position-“left”"><a href="#左侧边栏-position-“left”" class="headerlink" title="左侧边栏 (position: “left”)"></a>左侧边栏 (position: “left”)</h4><p><img src="/images/posts/left-list.avif" alt="左侧边栏布局" loading="lazy" decoding="async" width="2192" height="1233"></p>
+<h4 id="右侧边栏-position-“right”"><a href="#右侧边栏-position-“right”" class="headerlink" title="右侧边栏 (position: “right”)"></a>右侧边栏 (position: “right”)</h4><p><img src="/images/posts/right-grid2.avif" alt="右侧边栏布局" loading="lazy" decoding="async" width="2192" height="1233"></p>
 <h4 id="特点"><a href="#特点" class="headerlink" title="特点"></a>特点</h4><ul>
 <li>侧边栏固定在页面其中一侧</li>
 <li>文章阅读区域体验更佳，更宽敞</li>
@@ -329,8 +314,8 @@
 <li>可以展示更多辅助信息</li>
 <li>适合宽屏显示器</li>
 </ul>
-<h4 id="布局结构"><a href="#布局结构" class="headerlink" title="布局结构"></a>布局结构</h4><p><img src="/images/posts/both-list.avif" alt="双侧边栏+列表布局"></p>
-<p><img src="/images/posts/both-grid.avif" alt="双侧边栏+网格布局"></p>
+<h4 id="布局结构"><a href="#布局结构" class="headerlink" title="布局结构"></a>布局结构</h4><p><img src="/images/posts/both-list.avif" alt="双侧边栏+列表布局" loading="lazy" decoding="async" width="2192" height="1233"></p>
+<p><img src="/images/posts/both-grid.avif" alt="双侧边栏+网格布局" loading="lazy" decoding="async" width="2192" height="1233"></p>
 <h4 id="适用场景-1"><a href="#适用场景-1" class="headerlink" title="适用场景"></a>适用场景</h4><ul>
 <li>宽屏桌面端浏览</li>
 <li>信息密集型博客</li>
@@ -347,7 +332,7 @@
 <li>展示更多文章摘要</li>
 <li>适合深度阅读</li>
 </ul>
-<h4 id="列表布局结构"><a href="#列表布局结构" class="headerlink" title="列表布局结构"></a>列表布局结构</h4><p><img src="/images/posts/left-list.avif" alt="列表模式布局"></p>
+<h4 id="列表布局结构"><a href="#列表布局结构" class="headerlink" title="列表布局结构"></a>列表布局结构</h4><p><img src="/images/posts/left-list.avif" alt="列表模式布局" loading="lazy" decoding="async" width="2192" height="1233"></p>
 <h4 id="封面位置"><a href="#封面位置" class="headerlink" title="封面位置"></a>封面位置</h4><p>列表模式的封面图默认在卡片右侧，可以通过 <code>coverPosition</code> 改到左侧。改到左侧后，标题前的主题色竖线会自动隐藏（它是贴着卡片左边缘的设计），腾出的间距留给正文。</p>
 <p>网格模式的封面固定在卡片顶部，不受这项配置影响。</p>
 <h4 id="优点"><a href="#优点" class="headerlink" title="优点"></a>优点</h4><ul>
@@ -366,12 +351,12 @@
 <li>适合快速浏览</li>
 </ul>
 <h4 id="自适应网格"><a href="#自适应网格" class="headerlink" title="自适应网格"></a>自适应网格</h4><p>网格模式通过 <code>columnWidth</code> 配置卡片的最小宽度（单位 px），浏览器会根据容器可用宽度自动计算能容纳多少列。</p>
-<p><img src="/images/posts/left-grid3.avif" alt="网格布局"></p>
+<p><img src="/images/posts/left-grid3.avif" alt="网格布局" loading="lazy" decoding="async" width="2192" height="1233"></p>
 <h4 id="配置示例-3"><a href="#配置示例-3" class="headerlink" title="配置示例"></a>配置示例</h4><figure class="highlight typescript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// src/config/siteConfig.ts</span></span><br><span class="line"><span class="keyword">export</span> <span class="keyword">const</span> <span class="attr">siteConfig</span>: <span class="title class_">SiteConfig</span> = &#123;</span><br><span class="line">  <span class="attr">postListLayout</span>: &#123;</span><br><span class="line">    <span class="attr">defaultMode</span>: <span class="string">&quot;grid&quot;</span>,</span><br><span class="line">    <span class="attr">grid</span>: &#123;</span><br><span class="line">      <span class="attr">masonry</span>: <span class="literal">true</span>,      <span class="comment">// 开启瀑布流</span></span><br><span class="line">      <span class="attr">columnWidth</span>: <span class="number">320</span>,   <span class="comment">// 卡片最小宽度(px)，浏览器自动计算列数</span></span><br><span class="line">    &#125;,</span><br><span class="line">  &#125;,</span><br><span class="line">&#125;;</span><br></pre></td></tr></table></figure>
 
 <hr>
 <h3 id="2-3-瀑布流布局-Masonry"><a href="#2-3-瀑布流布局-Masonry" class="headerlink" title="2.3 瀑布流布局 (Masonry)"></a>2.3 瀑布流布局 (Masonry)</h3><p>Firefly 的网格模式内置了智能瀑布流布局支持，解决了网格布局中因图文混合文章导致的卡片高度不一致导致的空白问题。</p>
-<p><img src="/images/posts/masonry.avif" alt="瀑布流布局"></p>
+<p><img src="/images/posts/masonry.avif" alt="瀑布流布局" loading="lazy" decoding="async" width="2192" height="1233"></p>
 <ul>
 <li><strong>智能排版</strong>：自动将卡片放置到最短的列，最大化利用垂直空间。</li>
 <li><strong>消除空白</strong>：通过绝对定位精确计算每个卡片的位置，让卡片紧贴上方卡片，消除垂直方向的空白间隙。</li>
@@ -453,13 +438,13 @@
 
           <div class="post-nav">
             <div class="post-nav-item">
-                <a href="/posts/encrypted-demo/" rel="prev" title="Firefly 文章加密">
-                  <i class="fa fa-angle-left"></i> Firefly 文章加密
+                <a href="/posts/guide/firefly-wiki-link/" rel="prev" title="Firefly Wiki Link 内部链接示例">
+                  <i class="fa fa-angle-left"></i> Firefly Wiki Link 内部链接示例
                 </a>
             </div>
             <div class="post-nav-item">
-                <a href="/posts/guide/firefly-wiki-link/" rel="next" title="Firefly Wiki Link 内部链接示例">
-                  Firefly Wiki Link 内部链接示例 <i class="fa fa-angle-right"></i>
+                <a href="/posts/code-examples/" rel="next" title="Firefly 代码块示例">
+                  Firefly 代码块示例 <i class="fa fa-angle-right"></i>
                 </a>
             </div>
           </div>
@@ -479,14 +464,12 @@
     <div class="footer-inner">
 
   <div class="copyright">
-    &copy; 
+    &copy; 2024 – 
     <span itemprop="copyrightYear">2026</span>
     <span class="with-love">
       <i class="fa fa-heart"></i>
     </span>
-    <span class="author" itemprop="copyrightHolder">imxishuo</span>
-  </div>
-  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
+    <span class="author" itemprop="copyrightHolder">imsudo.cn</span>
   </div>
 
     </div>
@@ -502,31 +485,109 @@
     <i class="fa fa-arrow-up fa-lg"></i>
     <span>0%</span>
   </div>
+  <div class="reading-progress-bar"></div>
 
 <noscript>
   <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
 </noscript>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.10.1/mermaid.min.js" integrity="sha256-BmQmdWDS8X2OTbrwELWK366LV6escyWhHHe0XCTU/Hk=" crossorigin="anonymous" defer></script>
+
+
+
 <script>
 (function () {
-  function renderMermaid() {
-    var nodes = document.querySelectorAll('.mermaid:not([data-processed])');
-    if (!nodes.length || !window.mermaid) return;
-    var dark = document.documentElement.getAttribute('data-theme') === 'dark';
-    window.mermaid.initialize({
-      startOnLoad: false,
-      securityLevel: 'strict',
-      theme: dark ? 'dark' : 'default',
-      fontFamily: 'inherit',
-      flowchart: { curve: 'linear' },
-      sequence: { actorMargin: 50 }
-    });
-    window.mermaid.run({ nodes: Array.prototype.slice.call(nodes) }).catch(function (error) {
-      console.error('Mermaid render failed', error);
-    });
-  }
+  document.addEventListener('DOMContentLoaded', function () {
+    var toggle = document.querySelector('.sidebar-toggle');
+    if (!toggle) return;
 
-  document.addEventListener('DOMContentLoaded', renderMermaid);
+    var hasTOC = function () {
+      return Boolean(document.querySelector('.sidebar-inner.sidebar-toc-active'));
+    };
+
+    var syncActiveToc = function () {
+      var utils = window.NexT && window.NexT.utils;
+      var sections = utils && utils.sections;
+      if (!Array.isArray(sections)) return;
+
+      var header = document.querySelector('header.header');
+      var threshold = (header ? header.getBoundingClientRect().height : 0) + 28;
+      var index = sections.findIndex(function (section) {
+        return section && section.getBoundingClientRect().top > threshold;
+      });
+      if (index === -1) {
+        index = sections.length - 1;
+      } else if (index > 0) {
+        index--;
+      }
+      if (index >= 0 && typeof utils.activateNavByIndex === 'function') {
+        utils.activateNavByIndex(index);
+      }
+    };
+
+    if (window.NexT && window.NexT.utils) {
+      window.NexT.utils.updateActiveNav = syncActiveToc;
+      syncActiveToc();
+    }
+
+    var updateLabel = function () {
+      var toc = hasTOC();
+      toggle.setAttribute('aria-label', toc ? '打开文章目录' : '打开站点概览');
+      toggle.setAttribute('title', toc ? '目录' : '概览');
+    };
+
+    toggle.setAttribute('tabindex', '0');
+    updateLabel();
+
+    toggle.addEventListener('keydown', function (event) {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        toggle.click();
+      }
+    });
+
+    document.querySelectorAll('.sidebar-nav li').forEach(function (item) {
+      item.addEventListener('click', function () {
+        window.setTimeout(updateLabel, 0);
+      });
+    });
+
+    document.addEventListener('click', function (event) {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+      var link = event.target.closest('.post-toc a.nav-link');
+      if (!link) return;
+
+      var id = decodeURIComponent((link.getAttribute('href') || '').replace(/^#/, ''));
+      var target = document.getElementById(id);
+      if (!target) return;
+
+      event.preventDefault();
+      event.stopPropagation();
+
+      var header = document.querySelector('header.header');
+      var offset = (header ? header.getBoundingClientRect().height : 0) + 22;
+      var top = target.getBoundingClientRect().top + window.scrollY - offset;
+      var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: top, behavior: reduceMotion ? 'auto' : 'smooth' });
+      window.history.pushState(null, document.title, link.href);
+      document.body.classList.remove('sidebar-active');
+    }, true);
+
+    var sidebar = document.querySelector('.sidebar');
+    if (sidebar) {
+      sidebar.addEventListener('click', function (event) {
+        var link = event.target.closest('.post-toc a');
+        if (link) {
+          document.body.classList.remove('sidebar-active');
+        }
+      });
+    }
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') {
+        document.body.classList.remove('sidebar-active');
+      }
+    });
+  });
 })();
 </script>
 
